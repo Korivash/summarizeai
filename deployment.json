@@ -1,0 +1,8 @@
+{
+  "environment": "production",
+  "provider": "docker",
+  "deployedAt": "2026-01-06T21:10:53.312Z",
+  "projectName": "SummarizeAI",
+  "version": "1.0.0",
+  "url": "https://summarizeai.example.com"
+}
