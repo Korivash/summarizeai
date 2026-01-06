@@ -1,17 +1,27 @@
+
 {
   "name": "summarizeai",
   "version": "1.0.0",
   "description": "AI-powered summarization API",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
   },
   "dependencies": {
     "fastify": "^4.0.0",
     "uuid": "^9.0.0",
-    "dotenv": "^16.0.0"
+    "dotenv": "^16.0.0",
+    "axios": "^1.0.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.0"
-  }
+  },
+  "keywords": [
+    "summarization",
+    "api",
+    "ai"
+  ],
+  "author": "AI Factory",
+  "license": "ISC"
 }
